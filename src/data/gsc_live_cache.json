@@ -1,14 +1,14 @@
 {
-  "lastSyncedAt": "2026-12-03T01:02:37.659143+00:00",
-  "lastPushedAt": "2026-12-03T01:02:37.659143+00:00",
-  "lastPushedDisplay": "2026-12-03 09:02:37 (北京时间)",
+  "lastSyncedAt": "2026-12-05T01:02:35.926225+00:00",
+  "lastPushedAt": "2026-12-05T01:02:35.926225+00:00",
+  "lastPushedDisplay": "2026-12-05 09:02:35 (北京时间)",
   "siteUrl": "https://adulttoysglobal.com/",
   "permissionLevel": "siteFullUser",
   "status": "CONNECTED",
   "autoPushStatus": {
     "active": true,
     "schedule": "每日自动执行 (09:00 AM)",
-    "totalUrlsPushed": 216,
+    "totalUrlsPushed": 217,
     "googleSitemapsSubmitted": 3,
     "googleIndexingApi": {
       "enabled": false,
@@ -21,15 +21,15 @@
       {
         "endpoint": "https://api.indexnow.org/indexnow",
         "status": 403,
-        "urlsCount": 216
+        "urlsCount": 217
       },
       {
         "endpoint": "https://www.bing.com/indexnow",
         "status": 403,
-        "urlsCount": 216
+        "urlsCount": 217
       }
     ],
-    "lastPushSummary": "成功向 Google Search Console 提交 3 个站点地图（覆盖全站 216 个页面），并向 Bing/IndexNow 全球引擎推送。"
+    "lastPushSummary": "成功向 Google Search Console 提交 3 个站点地图（覆盖全站 217 个页面），并向 Bing/IndexNow 全球引擎推送。"
   },
   "searchAnalytics": {
     "totalClicks": 3,
