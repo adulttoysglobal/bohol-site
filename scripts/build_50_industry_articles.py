@@ -1,7 +1,7 @@
 import os
 import json
 
-JOURNAL_DIR = r"C:\Users\admin\.gemini\antigravity\scratch\bohol-site\src\data\journal"
+JOURNAL_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "src", "data", "journal")
 os.makedirs(JOURNAL_DIR, exist_ok=True)
 
 # Helper to write an article markdown

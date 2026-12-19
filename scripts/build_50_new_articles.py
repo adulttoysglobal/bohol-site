@@ -11,7 +11,7 @@ from data_batch2_p3 import BATCH2_P3_ARTICLES
 from data_batch2_p4 import BATCH2_P4_ARTICLES
 from data_batch2_p5 import BATCH2_P5_ARTICLES
 
-JOURNAL_DIR = r"C:\Users\admin\.gemini\antigravity\scratch\bohol-site\src\data\journal"
+JOURNAL_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "src", "data", "journal")
 os.makedirs(JOURNAL_DIR, exist_ok=True)
 
 all_new_articles = (
