@@ -1,14 +1,14 @@
 {
-  "lastSyncedAt": "2026-12-23T01:00:50.988047+00:00",
-  "lastPushedAt": "2026-12-23T01:00:50.988047+00:00",
-  "lastPushedDisplay": "2026-12-23 09:00:50 (北京时间)",
+  "lastSyncedAt": "2026-12-24T01:00:51.050303+00:00",
+  "lastPushedAt": "2026-12-24T01:00:51.050303+00:00",
+  "lastPushedDisplay": "2026-12-24 09:00:51 (北京时间)",
   "siteUrl": "https://adulttoysglobal.com/",
   "permissionLevel": "siteFullUser",
   "status": "CONNECTED",
   "autoPushStatus": {
     "active": true,
     "schedule": "每日自动执行 (09:00 AM)",
-    "totalUrlsPushed": 228,
+    "totalUrlsPushed": 229,
     "googleSitemapsSubmitted": 3,
     "googleIndexingApi": {
       "enabled": true,
@@ -19,22 +19,22 @@
       {
         "endpoint": "https://api.indexnow.org/indexnow",
         "status": 403,
-        "urlsCount": 228
+        "urlsCount": 229
       },
       {
         "endpoint": "https://www.bing.com/indexnow",
         "status": 403,
-        "urlsCount": 228
+        "urlsCount": 229
       }
     ],
-    "lastPushSummary": "成功向 Google Search Console 提交 3 个站点地图（覆盖全站 228 个页面），并向 Bing/IndexNow 全球引擎推送。"
+    "lastPushSummary": "成功向 Google Search Console 提交 3 个站点地图（覆盖全站 229 个页面），并向 Bing/IndexNow 全球引擎推送。"
   },
   "searchAnalytics": {
     "totalClicks": 8,
-    "totalImpressions": 585,
-    "avgCtr": 1.37,
-    "avgPosition": 26.8,
-    "dateRange": "2026-11-25 ~ 2026-12-23",
+    "totalImpressions": 623,
+    "avgCtr": 1.28,
+    "avgPosition": 27.9,
+    "dateRange": "2026-11-26 ~ 2026-12-24",
     "queries": [
       {
         "keys": [
@@ -44,6 +44,15 @@
         "impressions": 3,
         "ctr": 0,
         "position": 74
+      },
+      {
+        "keys": [
+          "% handelnine global llp sex toys brand"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 82
       },
       {
         "keys": [
@@ -116,15 +125,6 @@
         "impressions": 1,
         "ctr": 0,
         "position": 83
-      },
-      {
-        "keys": [
-          "adult toy wholesale company"
-        ],
-        "clicks": 0,
-        "impressions": 3,
-        "ctr": 0,
-        "position": 84.33333333333333
       }
     ],
     "pages": [
@@ -133,27 +133,27 @@
           "https://adulttoysglobal.com/journal/customs-clearance-hs-codes-adult-novelty/"
         ],
         "clicks": 3,
-        "impressions": 82,
-        "ctr": 0.036585365853658534,
-        "position": 6.585365853658536
+        "impressions": 84,
+        "ctr": 0.03571428571428571,
+        "position": 6.511904761904762
       },
       {
         "keys": [
           "https://adulttoysglobal.com/catalogue/"
         ],
         "clicks": 1,
-        "impressions": 22,
-        "ctr": 0.045454545454545456,
-        "position": 29.681818181818183
+        "impressions": 23,
+        "ctr": 0.043478260869565216,
+        "position": 29.08695652173913
       },
       {
         "keys": [
           "https://adulttoysglobal.com/journal/air-pulse-suction-vs-vibration-science/"
         ],
         "clicks": 1,
-        "impressions": 19,
-        "ctr": 0.05263157894736842,
-        "position": 5.157894736842105
+        "impressions": 21,
+        "ctr": 0.047619047619047616,
+        "position": 5.523809523809524
       },
       {
         "keys": [
@@ -162,25 +162,25 @@
         "clicks": 1,
         "impressions": 25,
         "ctr": 0.04,
-        "position": 7.56
+        "position": 7.72
       },
       {
         "keys": [
           "https://adulttoysglobal.com/journal/how-to-wash-dry-powder-tpe-sleeves/"
         ],
         "clicks": 1,
-        "impressions": 22,
-        "ctr": 0.045454545454545456,
-        "position": 9.136363636363637
+        "impressions": 24,
+        "ctr": 0.041666666666666664,
+        "position": 9.541666666666666
       },
       {
         "keys": [
           "https://adulttoysglobal.com/products/"
         ],
         "clicks": 1,
-        "impressions": 62,
-        "ctr": 0.016129032258064516,
-        "position": 60.58064516129032
+        "impressions": 70,
+        "ctr": 0.014285714285714285,
+        "position": 58.714285714285715
       },
       {
         "keys": [
@@ -205,9 +205,9 @@
           "https://adulttoysglobal.com/contact/"
         ],
         "clicks": 0,
-        "impressions": 44,
+        "impressions": 45,
         "ctr": 0,
-        "position": 94.04545454545455
+        "position": 97.82222222222222
       },
       {
         "keys": [
@@ -224,62 +224,62 @@
   "sitemaps": [
     {
       "path": "https://adulttoysglobal.com/sitemap.xml",
-      "lastSubmitted": "2026-12-23T01:00:06.276Z",
+      "lastSubmitted": "2026-12-24T01:00:06.470Z",
       "isPending": true,
       "isSitemapsIndex": true,
-      "lastDownloaded": "2026-12-22T01:30:46.798Z",
+      "lastDownloaded": "2026-12-23T01:30:45.995Z",
       "warnings": "0",
       "errors": "0",
       "contents": [
         {
           "type": "web",
-          "submitted": "229",
+          "submitted": "230",
           "indexed": "0"
         }
       ]
     },
     {
       "path": "https://adulttoysglobal.com/sitemap-0.xml",
-      "lastSubmitted": "2026-12-23T01:00:05.969Z",
+      "lastSubmitted": "2026-12-24T01:00:06.007Z",
       "isPending": true,
       "isSitemapsIndex": false,
       "type": "sitemap",
-      "lastDownloaded": "2026-12-23T00:04:45.017Z",
+      "lastDownloaded": "2026-12-23T22:43:45.249Z",
       "warnings": "0",
       "errors": "0",
       "contents": [
         {
           "type": "web",
-          "submitted": "229",
+          "submitted": "230",
           "indexed": "0"
         }
       ]
     },
     {
       "path": "https://adulttoysglobal.com/sitemap-index.xml",
-      "lastSubmitted": "2026-12-23T01:00:05.519Z",
+      "lastSubmitted": "2026-12-24T01:00:05.487Z",
       "isPending": true,
       "isSitemapsIndex": true,
-      "lastDownloaded": "2026-12-22T01:30:44.338Z",
+      "lastDownloaded": "2026-12-23T01:30:45.386Z",
       "warnings": "0",
       "errors": "0",
       "contents": [
         {
           "type": "web",
-          "submitted": "229",
+          "submitted": "230",
           "indexed": "0"
         }
       ]
     }
   ],
   "homepageInspection": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://adulttoysglobal.com/&id=YDz_uMVlBWYl1pI2eytn0A&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://adulttoysglobal.com/&id=i_3MiKMkwdtlyXDvdg281A&utm_medium=link&utm_source=api",
     "indexStatusResult": {
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "robotsTxtState": "ALLOWED",
       "indexingState": "INDEXING_ALLOWED",
-      "lastCrawlTime": "2026-12-19T02:11:26Z",
+      "lastCrawlTime": "2026-12-23T20:55:32Z",
       "pageFetchState": "SUCCESSFUL",
       "googleCanonical": "https://adulttoysglobal.com/",
       "userCanonical": "https://adulttoysglobal.com/",
