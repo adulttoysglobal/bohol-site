@@ -1,5 +1,19 @@
 [
   {
+    "time": "2026-12-25T01:00:50.681739+00:00",
+    "timeBeijing": "2026-12-25 09:00:50 (北京时间)",
+    "urlsCount": 230,
+    "sitemapsCount": 3,
+    "status": "SUCCESS"
+  },
+  {
+    "time": "2026-12-24T01:31:31.048922+00:00",
+    "timeBeijing": "2026-12-24 09:31:31 (北京时间)",
+    "urlsCount": 230,
+    "sitemapsCount": 3,
+    "status": "SUCCESS"
+  },
+  {
     "time": "2026-12-24T01:00:51.050303+00:00",
     "timeBeijing": "2026-12-24 09:00:51 (北京时间)",
     "urlsCount": 229,
@@ -402,20 +416,6 @@
     "time": "2026-11-17T01:31:39.188217+00:00",
     "timeBeijing": "2026-11-17 09:31:39 (北京时间)",
     "urlsCount": 201,
-    "sitemapsCount": 3,
-    "status": "SUCCESS"
-  },
-  {
-    "time": "2026-11-17T01:00:45.501893+00:00",
-    "timeBeijing": "2026-11-17 09:00:45 (北京时间)",
-    "urlsCount": 200,
-    "sitemapsCount": 3,
-    "status": "SUCCESS"
-  },
-  {
-    "time": "2026-11-16T01:31:30.119350+00:00",
-    "timeBeijing": "2026-11-16 09:31:30 (北京时间)",
-    "urlsCount": 200,
     "sitemapsCount": 3,
     "status": "SUCCESS"
   }
