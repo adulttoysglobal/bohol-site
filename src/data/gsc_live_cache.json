@@ -1,33 +1,35 @@
 {
-  "lastSyncedAt": "2026-12-30T01:00:51.073927+00:00",
-  "lastPushedAt": "2026-12-30T01:00:51.073927+00:00",
-  "lastPushedDisplay": "2026-12-30 09:00:51 (北京时间)",
+  "lastSyncedAt": "2026-12-31T01:02:45.670620+00:00",
+  "lastPushedAt": "2026-12-31T01:02:45.670620+00:00",
+  "lastPushedDisplay": "2026-12-31 09:02:45 (北京时间)",
   "siteUrl": "https://adulttoysglobal.com/",
   "permissionLevel": "siteFullUser",
   "status": "CONNECTED",
   "autoPushStatus": {
     "active": true,
     "schedule": "每日自动执行 (09:00 AM)",
-    "totalUrlsPushed": 235,
+    "totalUrlsPushed": 236,
     "googleSitemapsSubmitted": 3,
     "googleIndexingApi": {
-      "enabled": true,
-      "pushedCount": 66,
-      "status": "SUCCESS (66 URLs notified)"
+      "enabled": false,
+      "pushedCount": 0,
+      "status": "SERVICE_DISABLED (可通过控制台一键开启)",
+      "activationUrl": "https://console.developers.google.com/apis/api/indexing.googleapis.com/overview?project=70021081670",
+      "notice": "Web Search Indexing API 可在 Google Cloud 随时一键点按启用"
     },
     "indexNow": [
       {
         "endpoint": "https://api.indexnow.org/indexnow",
         "status": 403,
-        "urlsCount": 235
+        "urlsCount": 236
       },
       {
         "endpoint": "https://www.bing.com/indexnow",
         "status": 403,
-        "urlsCount": 235
+        "urlsCount": 236
       }
     ],
-    "lastPushSummary": "成功向 Google Search Console 提交 3 个站点地图（覆盖全站 235 个页面），并向 Bing/IndexNow 全球引擎推送。"
+    "lastPushSummary": "成功向 Google Search Console 提交 3 个站点地图（覆盖全站 236 个页面），并向 Bing/IndexNow 全球引擎推送。"
   },
   "searchAnalytics": {
     "totalClicks": 8,
@@ -224,10 +226,10 @@
   "sitemaps": [
     {
       "path": "https://adulttoysglobal.com/sitemap.xml",
-      "lastSubmitted": "2026-12-30T01:00:06.633Z",
+      "lastSubmitted": "2026-12-30T01:30:57.825Z",
       "isPending": true,
       "isSitemapsIndex": true,
-      "lastDownloaded": "2026-12-29T01:30:51.749Z",
+      "lastDownloaded": "2026-12-30T01:00:07.428Z",
       "warnings": "0",
       "errors": "0",
       "contents": [
@@ -240,11 +242,11 @@
     },
     {
       "path": "https://adulttoysglobal.com/sitemap-0.xml",
-      "lastSubmitted": "2026-12-30T01:00:06.268Z",
+      "lastSubmitted": "2026-12-30T01:30:57.496Z",
       "isPending": true,
       "isSitemapsIndex": false,
       "type": "sitemap",
-      "lastDownloaded": "2026-12-29T22:30:33.492Z",
+      "lastDownloaded": "2026-12-30T01:00:08.553Z",
       "warnings": "0",
       "errors": "0",
       "contents": [
@@ -257,10 +259,10 @@
     },
     {
       "path": "https://adulttoysglobal.com/sitemap-index.xml",
-      "lastSubmitted": "2026-12-30T01:00:05.744Z",
+      "lastSubmitted": "2026-12-30T01:30:57.211Z",
       "isPending": true,
       "isSitemapsIndex": true,
-      "lastDownloaded": "2026-12-29T01:30:50.662Z",
+      "lastDownloaded": "2026-12-30T01:00:06.532Z",
       "warnings": "0",
       "errors": "0",
       "contents": [
@@ -273,7 +275,7 @@
     }
   ],
   "homepageInspection": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://adulttoysglobal.com/&id=w0lMLQMpsw0sBu30Z7kEVg&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://adulttoysglobal.com/&id=Z-Jk-H-GCj-hjKnBgBpMng&utm_medium=link&utm_source=api",
     "indexStatusResult": {
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
